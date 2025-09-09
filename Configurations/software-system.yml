@@ -1,0 +1,13 @@
+id: af64c9ae-cede-4127-8ba7-bd67dc6a52ce
+name: SoftwareSystem
+type: software-system
+description: This is a sample software system configuration for C4 model generation.
+children:
+- id: d71c9ca4-1ad6-4a76-a65d-3cca8706b759
+  type: service
+- id: 545a381a-1648-41ef-a980-9e24b8b661c4
+  type: database
+- id: 4dea87d5-b53f-4974-9f6f-3c1f6022501a
+  type: web-application
+- id: 7f87d99e-33c7-4c17-88c5-1282476a6264
+  type: gateway
